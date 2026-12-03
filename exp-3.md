@@ -8,6 +8,7 @@
 ### 对图像拼接
 #### 7. 图像拼接：使用 cv2.warpPerspective 将 b 图映射到新画布，再将 a 图放入画布中对应的位置。8. 显示和保存：显示特征匹配图及拼接图，按键后关闭窗口；调用 cv2.imwrite 将拼接图保存为 c.jpg。
 <img width="1536" height="864" alt="baa44734c070c0df0e56682fb1f3219e" src="https://github.com/user-attachments/assets/67cfa06d-46c3-4c9a-8663-237a37fcd1e4" />
+
 #### 结果
 <img width="1737" height="297" alt="1bb9fea9e08415f8eabf75dba53cc9f1" src="https://github.com/user-attachments/assets/86b67083-b2fe-4666-b4f3-495afe4ac49f" />
 
