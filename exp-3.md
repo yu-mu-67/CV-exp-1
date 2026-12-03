@@ -10,5 +10,6 @@
 <img width="1536" height="864" alt="baa44734c070c0df0e56682fb1f3219e" src="https://github.com/user-attachments/assets/67cfa06d-46c3-4c9a-8663-237a37fcd1e4" />
 #### 结果
 <img width="1737" height="297" alt="1bb9fea9e08415f8eabf75dba53cc9f1" src="https://github.com/user-attachments/assets/86b67083-b2fe-4666-b4f3-495afe4ac49f" />
+
 ## 实验总结
 #### 本实验通过 SIFT 特征提取、FLANN 特征匹配、RANSAC 变换估计和透视变换，构建了两幅图像的基本拼接流程。
